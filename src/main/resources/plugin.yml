@@ -1,0 +1,13 @@
+name: EventCurrencyBridge
+main: me.shini9000.eventcurrencybridge.EventCurrencyBridge
+version: 1.0.0
+api-version: 1.19
+commands:
+  eventtokens:
+    description: Forwards token commands to the proxy
+    usage: /eventtokens <give|take|set> <player> <amount>
+    aliases: [etokens, et]
+permissions:
+  eventcurrency.bridge.use:
+    default: true
+    description: Permission to use the bridge command
